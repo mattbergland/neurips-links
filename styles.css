@@ -76,9 +76,9 @@ body::before {
 
 .hero-symbol {
   display: block;
-  width: 48px;
+  width: 24px;
   height: auto;
-  margin-bottom: 24px;
+  margin-bottom: 18px;
 }
 
 h1 {

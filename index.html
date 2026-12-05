@@ -109,5 +109,16 @@
       </a>
     </footer>
   </main>
+  <script type="module">
+    const tryDevin = document.querySelector(".try-devin");
+    tryDevin.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "touch" && event.isPrimary) tryDevin.classList.add("is-pressed");
+    });
+    for (const type of ["pointerup", "pointercancel"]) {
+      tryDevin.addEventListener(type, (event) => {
+        if (event.pointerType === "touch" && event.isPrimary) tryDevin.classList.remove("is-pressed");
+      });
+    }
+  </script>
 </body>
 </html>

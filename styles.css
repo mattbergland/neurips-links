@@ -131,20 +131,19 @@ body::before {
 .try-devin {
   align-items: center;
   gap: 14px;
-  border: 1px solid;
+  border: 1px solid var(--hairline);
   border-radius: var(--corners);
+  background: var(--surface-translucent);
+  color: var(--ink);
   line-height: 1.2;
   text-decoration: none;
-  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
 }
 
 .event-link {
   display: grid;
   grid-template-columns: var(--cover-size) minmax(0, 1fr) auto;
   padding: 8px 18px 8px 8px;
-  border-color: var(--hairline);
-  background: var(--surface-translucent);
-  color: var(--ink);
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
 }
 
 .try-devin {
@@ -152,6 +151,12 @@ body::before {
   justify-content: space-between;
   min-height: 58px;
   padding: 17px 18px;
+  transition: transform .2s ease;
+}
+
+.try-devin:active,
+.try-devin.is-pressed,
+.try-devin:focus-visible {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--surface);
@@ -194,8 +199,9 @@ body::before {
   }
 
   .try-devin:hover {
-    background: var(--ink);
-    border-color: var(--ink);
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--surface);
     transform: translateY(-2px);
   }
 

@@ -74,19 +74,21 @@ body::before {
 
 .hero { animation: fade-up .7s var(--ease-entrance) .1s both; }
 
-.hero-symbol {
-  display: block;
-  width: 24px;
-  height: auto;
-  margin-bottom: 18px;
-}
-
-h1 {
+.hero-title {
+  display: flex;
+  align-items: center;
+  gap: .25em;
   margin-bottom: 8px;
   font-size: var(--headline);
   font-weight: 400;
   line-height: var(--headline-line-height);
   letter-spacing: -.02em;
+}
+
+.hero-lockup {
+  display: block;
+  width: auto;
+  height: .9em;
 }
 
 .eyebrow {
